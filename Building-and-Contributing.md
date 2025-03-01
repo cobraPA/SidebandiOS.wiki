@@ -13,4 +13,5 @@ You should install Python 3.11 and brew on Mac.  The Python project has installa
 
 The SidebandOS build uses PythonSwiftLink, a newer library system that incorporates Kivy (which Sideband is built on), while also allowing direct access to Swift on iOS.  Look here for information on installing PSL:
 > https://pythonswiftlink.github.io/Wiki/setup/
+
 > https://pythonswiftlink.github.io/Wiki/project/kivy/create/
